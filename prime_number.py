@@ -1,10 +1,34 @@
-num=int(input("enter a number:"))
-if num<=1:
-    print("not prime")
-else:
-    for i in range(2,num):
-        if num%i==0:
-            print("not prime")
-            break
-    else:
-        print("prime number")
+```java
+import java.util.Scanner;
+
+class PrimeNumber {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        int n, i, count = 0;
+
+        System.out.println("Enter a number:");
+        n = sc.nextInt();
+
+        if (n <= 1) {
+            System.out.println("Not a Prime Number");
+        } else {
+            for (i = 2; i <= n / 2; i++) {
+                if (n % i == 0) {
+                    count++;
+                    break;
+                }
+            }
+
+            if (count == 0) {
+                System.out.println("Prime Number");
+            } else {
+                System.out.println("Not a Prime Number");
+            }
+        }
+
+        sc.close();
+    }
+}
+```
